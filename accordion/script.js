@@ -85,7 +85,6 @@ createAccordionData();
 
 const getAccordionTitles = document.querySelectorAll('.accordion_title');
 
-
 getAccordionTitles.forEach(curItem => {
     curItem.addEventListener('click', (event) => {
         if(curItem.classList.contains('active')) {
